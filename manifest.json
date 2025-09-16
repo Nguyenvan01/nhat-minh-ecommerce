@@ -1,0 +1,9 @@
+{
+  "name": "Nhat Minh — Tiles & Sanitary Ware",
+  "short_name": "Nhat Minh",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "icons": []
+}
